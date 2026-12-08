@@ -1,0 +1,31 @@
+import FmmModuli48
+
+#print axioms FmmModuli48.dot4_transpose_mul
+#print axioms FmmModuli48.matVec4_comp
+#print axioms FmmModuli48.contragredient_pairing_covariant
+#print axioms FmmModuli48.dot4_scale_left
+#print axioms FmmModuli48.dot4_scale_right
+#print axioms FmmModuli48.cross_ratio_gl4_and_scale_invariant
+#print axioms FmmModuli48.curve7_cross_ratio_strictly_separates
+#print axioms FmmModuli48.curve7_cross_ratio_non_harmonic
+#print axioms FmmModuli48.single_triad_mod4_taylor
+#print axioms FmmModuli48.single_triad_mod4_congruence
+#print axioms FmmModuli48.unpinned_farkas_mod4_impossibility
+#print axioms FmmModuli48.curve7_symbolic_Zt_identity
+#print axioms FmmModuli48.curve7_witness_triads_rank1
+#print axioms FmmModuli48.curve7_cross_ratio_equals_neg_one_plus_t
+#print axioms FmmModuli48.curve7_cross_ratio_den_nonzero_for_pos
+#print axioms FmmModuli48.pole8_flattening_minor_nonsingular
+#print axioms FmmModuli48.tangent10_all_in_jacobian_kernel_Z
+#print axioms FmmModuli48.tangent10_quotient_linearly_independent
+#print axioms FmmModuli48.sparse48_exact_mm444
+#print axioms FmmModuli48.sparse48_nnz_eq_616
+#print axioms FmmModuli48.sparse48_strictly_beats_dps26_and_dps25
+#print axioms FmmModuli48.dyadic48_exact_mm444
+#print axioms FmmModuli48.dyadic48_total_pole_eq_32
+#print axioms FmmModuli48.dyadic48_thirtytwo_pure_Z_triads
+#print axioms FmmModuli48.alphatensor47_valid_mod2
+#print axioms FmmModuli48.alphatensor47_h12_invariant
+#print axioms FmmModuli48.alphatensor47_farkas_jty_zero
+#print axioms FmmModuli48.alphatensor47_farkas_residual_eq_2_mod4
+#print axioms FmmModuli48.alphatensor47_farkas_weight_520

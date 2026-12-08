@@ -1,0 +1,10 @@
+name = "fmm_moduli_48"
+version = "1.0.0"
+defaultTargets = ["FmmModuli48"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+
+[[lean_lib]]
+name = "FmmModuli48"

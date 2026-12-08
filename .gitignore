@@ -1,0 +1,4 @@
+lean4/.lake/
+__pycache__/
+*.pyc
+lean4/axiom_report.txt

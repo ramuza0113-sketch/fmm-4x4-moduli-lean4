@@ -1,0 +1,6 @@
+{"version": "1.3.0",
+ "packagesDir": ".lake/packages",
+ "packages": [],
+ "name": "fmm_moduli_48",
+ "lakeDir": ".lake",
+ "fixedToolchain": false}
